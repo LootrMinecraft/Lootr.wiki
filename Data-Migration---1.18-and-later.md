@@ -1,6 +1,6 @@
 **[Discord](https://discord.noobanidus.com)**
 
-As of Lootr 0.1.15.49 for 1.18, the way data is stored has changed significantly.
+As of Lootr 0.1.15.49 for 1.18 ***and now 0.1.12.39 for 1.16.5***, the way data is stored has changed significantly.
 
 While this has been tested and has been found to be reliable, there are potentially edge-case issues that haven't been properly explored. 
 
