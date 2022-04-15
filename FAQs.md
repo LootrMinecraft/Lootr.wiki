@@ -2,7 +2,7 @@ Here are some common questions along with the answers.
 
 **Note**: This guide uses the term **Container**. This refers to all uniquely textured Lootr alternatives for Chests, Trapped Chests, Barrels, Minecarts-with-Chests and Shulker Boxes.
 
-### How does Lootr work? What is instanced loot?
+## How does Lootr work? What is instanced loot?
 
 Every player who opens a Lootr container for the first time is guaranteed their own unique loot, generated from the loot table associated with the container, regardless of whether the container has been opened by another player.
 
@@ -12,7 +12,7 @@ This is "instanced" in the same way as an ender chest: the contents of each Loot
 
 **Example**: If someone has looted a chest before you and dumped their "trash" in it, you **will still get your own unique loot**. Indeed, you will not be able to see another person's trash.
 
-### Can I break a Lootr container?
+## Can I break a Lootr container?
 
 Yes, **but it is not recommended**.
 
@@ -20,7 +20,7 @@ Unless you have a specific need to remove the container, breaking it will merely
 
 Servers can be configured to prevent containers from being broken at all (except by people in creative mode). 
 
-### Can I use Lootr containers for storage?
+## Can I use Lootr containers for storage?
 
 Yes, **but it is not recommended**. 
 
@@ -28,7 +28,7 @@ Anyone can break a Lootr container with enough effort (unless the server is conf
 
 Additionally, some Lootr chests
 
-### Is Lootr available for ... [1.12.2, 1.14.4, 1.15.2]
+## Is Lootr available for ... [1.12.2, 1.14.4, 1.15.2]
 
 No version of Lootr exists for 1.12.2.
 
@@ -39,7 +39,7 @@ If you are still desperate, you can compile them yourself based off of the branc
 a) The 1.14.4 version replaced **all** chest block entities and may have had unwanted side-effects.
 b) The 1.15.2 version **regularly** caused crashes during world generation.
 
-### Does Lootr work with datapacks? Does Lootr work with mods?
+## Does Lootr work with datapacks? Does Lootr work with mods?
 
 Yes, but there are a few specific exceptions.
 
@@ -51,13 +51,13 @@ Loot containers are replaced automatically whenever it is suitable: whether the 
 
 **Exception**: Some mods and datapack loot tables specifically look at the **block type** of the container being opened. If they are specifically looking for `minecraft:chest`, the logic will fail and the additional items may not be added.
 
-### Does Lootr change loot tables?
+## Does Lootr change loot tables?
 
 No. **Lootr fills containers in a manner identical to vanilla**. There is no modification or manipulation of tables.
 
 Likewise, Lootr doesn't have any functionality to allow you to modify loot.
 
-### Does Lootr work with Luck?
+## Does Lootr work with Luck?
 
 Yes, all player stats and contexts are properly passed through when filling containers from a loot table.
 
