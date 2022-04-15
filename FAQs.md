@@ -68,3 +68,15 @@ Yes, all player stats and contexts are properly passed through when filling cont
 Yes.
 
 The configuration for this is found in `lootr-client.toml` in the `config` directory in your Minecraft or modpack folder.
+
+## Can I use Lootr as a plug-in? Can I install Lootr only on my server?
+
+No.
+
+Amongst other things, Lootr registers new blocks and block entities, as well as network packets. It is not designed to function as a server-side only mod.
+
+## Can I use Lootr with [Bukkit, CraftBukkit, Mohist, Sponge, etc]?
+
+Maybe.
+
+Lootr requires the Forge mod loader. However, it has known incompatibilities with `CraftBukkit`, but this is not something that Lootr can fix.
