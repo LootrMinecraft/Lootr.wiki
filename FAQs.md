@@ -62,3 +62,9 @@ Likewise, Lootr doesn't have any functionality to allow you to modify loot.
 Yes, all player stats and contexts are properly passed through when filling containers from a loot table.
 
 **Note**: Most loot tables are not configured to function with luck. Indeed, of the vanilla loot tables, **only the fishing loot tables function in this manner**.
+
+## Can I disable the unique textures?
+
+Yes.
+
+The configuration for this is found in `lootr-client.toml` in the `config` directory in your Minecraft or modpack folder.
