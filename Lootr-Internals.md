@@ -12,7 +12,7 @@ Lootr creates several blocks that act as alternatives for vanilla blocks:
 
 1. Lootr Chest [Complete]
 2. Lootr Trapped Chest [Complete?]
-3. Lootr Barrel [In progress -- open state change]
+3. Lootr Barrel [Complete]
 4. Lootr Shulker Box [Complete?]
 5. Trophy [Complete?]
 
