@@ -31,7 +31,7 @@ Lootr creates several block entities for its alternate blocks:
 
 Lootr creates one entity as an alternative to the vanilla minecart-with-chest:
 
-1. Lootr Minecart-with-Chest [**Required**]
+1. Lootr Minecart-with-Chest [Complete]
 
 ## Events
 
@@ -53,7 +53,7 @@ As this event can occur asynchronously during world generation, the information 
 
 This event is canceled to prevent a vanilla minecart-with-chest from being spawned, where relevant.
 
-[**Required**]
+[Complete]
 
 ### Chunk Events
 
@@ -83,7 +83,7 @@ The following network packets are curated by Lootr:
 
 These packets are specifically sent from the server to the client whenever a player opens a Lootr Minecart-with-Chest and ensures that they properly render with the correct color: gold for unopened, blue for opened.
 
-[**Required**]
+[Complete]
 
 ## Utility
 
@@ -150,7 +150,7 @@ The Entity Ticker contains essential information to spawn Lootr Minecarts-with-C
 
 The Entity Ticker is `synchronized` to ensure thread safety.
 
-[**Required**]
+[Complete]
 
 ## Tile Ticker
 
@@ -187,7 +187,7 @@ The other two mixins are specifically focus on the `addBlockEntity` method, and 
 
 ## Entity Renderers
 
-1. Lootr Minecart-with-Chest Renderer [**Required**]
+1. Lootr Minecart-with-Chest Renderer [Complete]
 
 ## Item Renderers
 
