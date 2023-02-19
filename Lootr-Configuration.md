@@ -67,6 +67,8 @@ Values specified `in variable definition` are defaults.
 
 # Fabric
 
+**Additional containers are supported using data packs and tags.** Indeed, this is how Vanilla containers are originally listed. [Please see the source code data pack for more information](https://github.com/noobanidus/Lootr/tree/fabric-1.18/src/main/resources/data/lootr/tags/blocks/convert).
+
 ## Debug options
 
 `"debugMode": false,` - Currently debug mode does nothing.
