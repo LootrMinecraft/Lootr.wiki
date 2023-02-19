@@ -1,8 +1,6 @@
-Forge
------
+# Forge
 
-Common Configuration
-====================
+## Common Configuration
 
 **Please note that structure blacklists are not functional outside of 1.16.5 due to tagging and holder changes.**
 
@@ -63,7 +61,65 @@ Values specified `in variable definition` are defaults.
 
 `refresh_value = 24000` - How long (in ticks) a refreshing loot containers should take to refresh their contents (default 20 minutes = 20 * 60 * 20) Range: > 0
 
-Client Configuration
-====================
+## Client Configuration
 
 `vanilla_textures = false` - Set to true to use vanilla textures instead of Lootr special textures. Note: this will prevent previously opened chests from rendering differently
+
+# Fabric
+
+## Debug options
+
+`"debugMode": false,` - Currently debug mode does nothing.
+
+`"report_unresolved_tables": false` - Reports loot tables in containers that resolve to an empty or null value.
+
+## Seed options
+`"randomize_seed": true` - Randomizes the seed of each container. Setting this to true will cause all containers to have identical loot.
+
+## Conversion options
+`"skip_unloaded": true,` - Containers that are in unloaded chunks are skipped. When the chunk is next loaded, the container will be added back into the queue.
+
+`"maximum_age": 3600,` - The maximum amount of time a container should spend in the queue.
+
+`"convert_mineshafts": true` - Whether or not Mineshafts should be converted to use Lootr Minecarts.
+
+## Breaking options
+`"disable_break": false,` - Prevents containers from being broken unless done so while sneaking in creative mode.
+
+`"power_comparators": true,` - When true, causes comparator output from containers to be 1, when false, 0. Default behaviour for a comparator on a chest is to output based on the number of items; some structures have traps based on this, but a default output of 0 results in the trap triggering as soon as the structure is loaded.
+
+`"blast_resistant": false` - When true, prevents containers from being destroyed by explosions.
+
+## Lists
+
+`"dimension_whitelist": [],` - Dimensions where loot containers should explicitly be converted
+
+`"dimension_blacklist": [],` - Dimensions where loot containers explicitly should NOT be converted
+
+`"loot_table_blacklist": [],` - List of loot tables which, if used in a container, should not be converted
+
+`"loot_modid_blacklist": [],` - List of modids which, if used in a container's loot table, should not be converted.
+
+`"loot_structure_blacklist": []` - Currently non-functional.
+
+## Decay
+
+`"decay_value": 6000,` - The amount of time in ticks it takes for a container to decay.
+
+`"decay_all": false,` - Whether or not all containers should be marked to decay after being opened for the first time.
+
+`"decay_modids": [],` - A list of specific modids which, if used in the container's loot table, will cause it to be marked for decay the first time it is opened.
+
+`"decay_loot_tables": [],` - A list of loot tables which, if used in a container, will cause it to be marked for decay the first time it is opened.
+
+`"decay_dimensions": [],` ` A list of dimensions where containers should be marked for decay the first time they are opened.
+
+`"decay_structures": []` - Currently non-functional.
+
+## Refresh
+
+All values are identical in function to decay.
+
+## Vanilla
+
+`"vanilla_textures": false` - Client-side option that forces containers to be displayed using vanilla visuals.
