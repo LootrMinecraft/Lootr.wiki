@@ -24,7 +24,7 @@ For 1.16.5 and later:
 
 `/lootr cart <table>` - allows the selection of the loot table (auto-complete)
 
-`/lootr custom` - converts an inventory (chest) that the player is standing on into a custom inventory
+`/lootr custom` - converts an inventory (chest or barrel) that the player is standing on into a custom inventory
 
 `/lootr id` - provides the unique identifier for the container that the player is standing on
 
