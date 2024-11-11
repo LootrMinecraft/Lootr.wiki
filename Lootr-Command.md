@@ -24,7 +24,11 @@ For 1.16.5 and later:
 
 `/lootr cart <table>` - allows the selection of the loot table (auto-complete)
 
-`/lootr custom` - converts an inventory (chest or barrel) that the player is standing on into a custom inventory
+`/lootr custom` - converts an inventory (1.21 and onwards: tagged blocks, earlier: chests and barrels) that the player is standing on into a custom inventory
+
+`/lootr open_as <player>` - allows you to open a container as though you were another player. (since 1.20)
+
+`/lootr open_as_uuid <uuid>` - allows you to open a container as though you were another player, providing their UUID rather than the player name. (since 1.20)
 
 `/lootr id` - provides the unique identifier for the container that the player is standing on
 
@@ -33,3 +37,5 @@ For 1.16.5 and later:
 `/lootr decay` - marks the container the player is standing on to be decayed based on the decay_duration configuration option.
 
 `/lootr openers <location>` - lists the UUID and player names of people who have looted the chest at the current location (use relative coordinates)
+
+`/lootr convert <startx> <starty> <startz> <stopx> <stopy> <stopz>` - converts all containers that are eligible (`lootr:convert/custom_eligible`) within the confines specified into custom containers. (since 1.21)
