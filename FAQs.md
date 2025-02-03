@@ -93,6 +93,8 @@ Q: How do I add blocks for conversion?
 
 A: As per the above question, the standard way to do this is through `block tags`. You can see the default [block tags in the Lootr source code](https://github.com/LootrMinecraft/Lootr/tree/arch-1.21/common/src/generated/resources/data/lootr/tags/block/convert).
 
+**Please note:** As it currently stands in all recent versions of Lootr, the blocks included in the tag must provide a block entity that extends `RandomizableContainerBlockEntity`. Any blocks added to this tag which do *not* provide this block entity extension will be discarded without notice.
+
 These block tags are divided thus:
 
 - `lootr:convert/barrels` for blocks that should be converted into Lootr barrels.
