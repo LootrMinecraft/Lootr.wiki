@@ -104,15 +104,15 @@ These block tags are divided thus:
 
 The other tags are as follows:
 
-- `lootr:convert/blacklist` for blocks that *shouldn't* be converted (and that otherwise might be converted by inclusion in a relevant tag). This is consulted last, and thus is always applied.
-- `lootr:convert/custom_eligible` for blocks that are eligible to have the `/lootr custom` and `/lootr convert` commands run on them.
+- `lootr:convert/blacklist` for blocks that *shouldn't* be converted (and that otherwise might be converted by inclusion in a relevant tag). This is consulted last, and thus is always applied. (This is not present in older versions of Lootr.)
+- `lootr:convert/custom_eligible` for blocks that are eligible to have the `/lootr custom` and `/lootr convert` commands run on them. (This is not present in older versions of Lootr.)
 - `lootr:convert/blocks` is a collection of the main four block conversion tags and does not need to be added to.
 
 To add additional chests, you will need to create a data pack. I recommend [MrBysco's Data Pack Tutorial](https://datapacks.mrbysco.dev/).
 
 For an example of how the data packs for BetterEnd and BetterNether are constructed, you can view the [source of them here](https://github.com/LootrMinecraft/Lootr/tree/arch-1.21/datapacks/betterend/data/lootr/tags/block/convert).
 
-In older versions of Lootr, blocks can be added in the configuration through `additional_chests`.
+In older versions of Lootr, blocks can be added in the configuration through `additional_chests`. In 1.16.5, the only way to add additional chests is through this configuration.
 
 ## Why are no Vanilla containers converting?
 
