@@ -30,6 +30,8 @@ A: No. Lootr is required on both the client and the server.
 
 If you are looking for a server-only solution, [LootIn by Lauriichan](https://www.spigotmc.org/resources/lootin-1-16-1-21-4-no-more-already-looted-chests.90453/) is available for Spigot-based servers.
 
+`Polymer` and `PolyMC` allow you to run client-side mods as "server only", and a Polymer plug-in for Lootr specifically exists as [`PolyLootr`](https://github.com/unilock/PolyLootr). 
+
 There are currently no plans for a NeoForge or Fabric-based "server only" version.
 
 ## How do I change the loot?
