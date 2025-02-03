@@ -74,16 +74,41 @@ A: The "client" configuration (the `lootr-common.toml` file for NeoForge, and th
 - You can switch between the old textures and the new textures (the configuration option varies slightly for some versions).
 - You can instead have all containers use Vanilla textures.
 
-## Why won't <random mod>'s container convert?
+## Why won't `<random mod>`'s container convert?
 
-A: The container from <random mod> isn't converting!
+Q: The container from `<random mod>` isn't converting!
 
-Q: By default, Lootr only converts Vanilla containers, but it can be configured to support other containers through tags **if that container supports loot tables**. 
+A: By default, Lootr only converts Vanilla containers, but it can be configured to support other containers through tags **if that container supports loot tables**. 
 
 For examples of these, see:
 
 - [Lootr-BetterEnd Compatibility](https://legacy.curseforge.com/minecraft/data-packs/lootr-compat-betterend)
 - [Lootr-BetterNether Compatibility](https://legacy.curseforge.com/minecraft/data-packs/lootr-compat-betternether)
+
+## How do I add blocks for conversion?
+
+Q: How do I add blocks for conversion?
+
+A: As per the above question, the standard way to do this is through `block tags`. You can see the default [block tags in the Lootr source code](https://github.com/LootrMinecraft/Lootr/tree/arch-1.21/common/src/generated/resources/data/lootr/tags/block/convert).
+
+These block tags are divided thus:
+
+- `lootr:convert/barrels` for blocks that should be converted into Lootr barrels.
+- `lootr:convert/chests` for blocks that should be converted into Lootr chests.
+- `lootr:convert/shulkers` for blocks that should be converted into Lootr shulkers.
+- `lootr:convert/trapped_chests` for blocks that should be converted into Lootr trapped chests.
+
+The other tags are as follows:
+
+- `lootr:convert/blacklist` for blocks that *shouldn't* be converted (and that otherwise might be converted by inclusion in a relevant tag). This is consulted last, and thus is always applied.
+- `lootr:convert/custom_eligible` for blocks that are eligible to have the `/lootr custom` and `/lootr convert` commands run on them.
+- `lootr:convert/blocks` is a collection of the main four block conversion tags and does not need to be added to.
+
+To add additional chests, you will need to create a data pack. I recommend [MrBysco's Data Pack Tutorial](https://datapacks.mrbysco.dev/).
+
+For an example of how the data packs for BetterEnd and BetterNether are constructed, you can view the [source of them here](https://github.com/LootrMinecraft/Lootr/tree/arch-1.21/datapacks/betterend/data/lootr/tags/block/convert).
+
+In older versions of Lootr, blocks can be added in the configuration through `additional_chests`.
 
 ## Why are no Vanilla containers converting?
 
