@@ -37,7 +37,7 @@ From this we can see the error "Expected name to be an item, was unknown string"
 
 In this example, we know what the item was *supposed* to be from the second part of the message, `scattered_weapons:hauntedbow`. This means that the item from **scattered_weapons** is either incorrectly named or missing.
 
-This most likely means that the mod [Scattered Weapons](https://www.curseforge.com/minecraft/mc-mods/scattered-weapons) has a problem with its code for loot. You can check that mod for updates if available, or, create a new world without the mod installed and see if the issue resolves itself.
+This most likely means that the mod [Scattered Weapons](https://www.curseforge.com/minecraft/mc-mods/scattered-weapons) has a problem with its code for loot. You can check that mod for updates if available, or, create a new world without the mod installed and see if the issue resolves itself. Please note that *removing the mod* may cause further issues.
 
 Alternately, it could mean that a *modpack* instead is changing the loot tables and has an error. If you are playing a mod pack, check if there are issues filed about this error.
 
@@ -52,4 +52,10 @@ When there is no mention of the loot table in `latest.log`, it means that the lo
 This error exists for a few reasons:
 
 1. The structure file within the mod references the wrong loot table, either because of a typo, or because the loot table's name was changed at some point, but the structure itself wasn't updated.
-2. The structure was generated **with an older version** of the mod, and, at the time it generated, referenced a loot table that **did** exist. However, an update has renamed the loot table to something else, 
+2. The structure was generated **with an older version** of the mod, and, at the time it generated, referenced a loot table that **did** exist. However, an update has renamed the loot table to something else, meaning that the *existing* (already-generated) containers reference a loot table that doesn't exist.
+
+In both cases, as the structure has already been generated with an incorrect loot table reference, there is no way to fix the issue.
+
+## Step 4
+
+If none of the above steps help you to resolve this issue, please open a [GitHub issue on our tracker](https://github.com/LootrMinecraft/Lootr/issues).
