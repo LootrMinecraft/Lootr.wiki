@@ -8,6 +8,12 @@ As text:
 
 There are several possible causes for this issue.
 
+# 1.21
+
+On 1.21, this issue can potentially be resolved by installing the mod [Save Loot Tables](https://www.curseforge.com/minecraft/mc-mods/saveloottables), which is available for Fabric and NeoForge.
+
+# 1.20
+
 ## Step 1
 
 If the loot table starts with `minecraft`, you can check that the loot table actually exists. Consult [a list such as this one on the MCreator wiki](https://mcreator.net/wiki/minecraft-vanilla-loot-tables-list#toc-index-1) and cross-reference that the named loot table exists.
