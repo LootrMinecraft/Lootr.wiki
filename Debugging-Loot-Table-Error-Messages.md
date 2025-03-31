@@ -10,7 +10,7 @@ There are several possible causes for this issue.
 
 # 1.21
 
-On 1.21, this issue can potentially be resolved by installing the mod [Save Loot Tables](https://www.curseforge.com/minecraft/mc-mods/saveloottables), which is available for Fabric and NeoForge.
+On 1.21, this issue can potentially be resolved by installing the mod [Save Loot Tables](https://www.curseforge.com/minecraft/mc-mods/save-loot-tables), which is available for Fabric and NeoForge.
 
 # 1.20
 
