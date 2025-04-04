@@ -8,11 +8,13 @@ As text:
 
 There are several possible causes for this issue.
 
-# 1.21
+# 1.20.1 and 1.21
 
 On 1.21, this issue can potentially be resolved by installing the mod [Save Loot Tables](https://www.curseforge.com/minecraft/mc-mods/save-loot-tables), which is available for Fabric and NeoForge.
 
-# 1.20
+This mod is also available for Fabric and Forge on 1.20.1.
+
+If this mod doesn't resolve the issue, please follow the steps below.
 
 ## Step 1
 
