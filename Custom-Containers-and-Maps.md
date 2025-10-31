@@ -12,7 +12,10 @@ Inventories function exactly the same as other Lootr containers: each player who
 
 However, unlike other Lootr containers, this loot will not be based off a loot table, but **be a copy of all of the items originally placed in the container before the `/lootr custom` command was executed**.
 
-# Caveat for 1.21.9 and earlier
+## Caveat for 1.21.9 and earlier
 
 The location of custom chests **is extremely important**. If you place it within spawn chunks, be aware that [spawn protection](https://minecraft.wiki/w/Spawn_protection) may prevent non-operators from opening the container.
 
+# Maps
+
+Some custom maps may add "loot chests" with specifically selected items in them, rather than 
