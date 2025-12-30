@@ -1,3 +1,5 @@
+(As of 1.21.1 `100` and later, this is no longer accurate and must be updated.)
+
 Lootr primarily functions by detecting block entities (descended from `RandomizableContainerBlockEntity`, associated with blocks such as `minecraft:chest`, `minecraft:barrel`, etc) that have a **specific loot table** associated with them. For example, when a "dungeon" feature is created (the mossy cobblestone box with a zombie spawner and a chest), it generates a chest with the loot table `minecraft:chests/simple_dungeon`.
 
 Whenever one of these block entities is detected during world generation, its location (and the dimension it spawned in) is stored. Later, after ensuring that the chunk has been fully generated, and that all chunks in a 5x5 radius around it have also been generated, the chest will be replaced with the Lootr equivalent.
