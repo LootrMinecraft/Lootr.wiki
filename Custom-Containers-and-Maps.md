@@ -24,7 +24,9 @@ The `/lootr convert` (in 1.21.1, `100` and later, this is now `/lootr custom-are
 
 # Custom Maps
 
-Some custom maps may add "loot chests" with specifically selected items in them, rather than using loot tables. In 1.21.1 `100` and later, there is a `/lootr custom-map` command.
+Some custom maps may add "loot chests" with specifically selected items in them, rather than using loot tables. In 1.21.1 `100` and later, there is a `/lootr custom-map <level>` command.
 
-This command slowly converts all containers which are a) not empty, and b) do not have a loot table associated with them and c) eligible to be converted as per `/lootr custom` (or `/lootr custom-chest`) into `lootr:lootr_inventory`s.
+This command slowly converts all containers in the specified dimension which are a) not empty, and b) do not have a loot table associated with them and c) eligible to be converted as per `/lootr custom` (or `/lootr custom-chest`) into `lootr:lootr_inventory`s.
+
+This force-loads all generated chunks within that dimension. 
 
